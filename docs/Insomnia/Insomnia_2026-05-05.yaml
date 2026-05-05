@@ -1,0 +1,622 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: S1_R3_R4 - AT2/3_PBE 2
+meta:
+  id: wrk_c9233e1fcc0748e5a075cae0c56454a2
+  created: 1774964088912
+  modified: 1775566619671
+  description: ""
+collection:
+  - name: Categorias
+    meta:
+      id: fld_a58077f2947344aa85b48ad3ec90cf43
+      created: 1774964141500
+      modified: 1774964141500
+      sortKey: -1774964141500
+      description: ""
+    children:
+      - url: localhost:8000/categorias
+        name: Criar
+        meta:
+          id: req_b4cbb00d54ac4eee9e182998d75c7a33
+          created: 1774964096068
+          modified: 1774965034902
+          isPrivate: false
+          description: ""
+          sortKey: -1774964209668
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome" : "eletronicos",
+            	"descricao" : null
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/1
+        name: Atualizar
+        meta:
+          id: req_17ca9e9f167e46ef9c66b199bdedf935
+          created: 1774964149829
+          modified: 1774975874586
+          isPrivate: false
+          description: ""
+          sortKey: -1774964209768
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Camisas",
+            	"descricao": "Camisas de Times"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias/2
+        name: Deletar
+        meta:
+          id: req_0b2537a9da21464ba50f564eae414dbb
+          created: 1774975415868
+          modified: 1774975415868
+          isPrivate: false
+          description: ""
+          sortKey: -1774964209480.5
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/categorias
+        name: Listar
+        meta:
+          id: req_15ab7dbb7bf148c79ca400afd583e419
+          created: 1774975423346
+          modified: 1774975423346
+          isPrivate: false
+          description: ""
+          sortKey: -1774052361033
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Produtos
+    meta:
+      id: fld_42d268b5983a42eaa409b452f5a08e59
+      created: 1774975394267
+      modified: 1774975394267
+      sortKey: -1774975394267
+      description: ""
+    children:
+      - url: localhost:8000/produtos/1
+        name: Deletar
+        meta:
+          id: req_689b745a1d9b4da98d7dc9e017cc0391
+          created: 1774964146823
+          modified: 1774980178747
+          isPrivate: false
+          description: ""
+          sortKey: -1774975438751
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/produtos
+        name: Listar
+        meta:
+          id: req_a5703f75abf4453ab04a97083cee0700
+          created: 1774964151944
+          modified: 1774975474785
+          isPrivate: false
+          description: ""
+          sortKey: -1774975438651
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/produtos/1
+        name: Atualizar
+        meta:
+          id: req_906d438846884c41acddf8503a596ba3
+          created: 1774975401495
+          modified: 1774978888048
+          isPrivate: false
+          description: ""
+          sortKey: -1774975438951
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |+
+            {
+            	"idCategoria": 1,
+            	"nome": "Camisa Palmeiras Branca",
+            	"valor": 599.90
+            }
+            	
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/produtos
+        name: Criar
+        meta:
+          id: req_c6fd18e20b1942db814b60879857528c
+          created: 1774975406781
+          modified: 1777985497728
+          isPrivate: false
+          description: ""
+          sortKey: -1774975438851
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+            - name: nome
+              value: Camisa Palmeiras Branca
+              description: ""
+              disabled: false
+            - name: valor
+              value: "599.90"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\49216747870\Downloads\CamisaPalmeirasWhite.png
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Clientes
+    meta:
+      id: fld_0430645cd7594842bdacc01ecc29563b
+      created: 1775566642714
+      modified: 1775580653158
+      sortKey: -1775566642714
+      description: ""
+    children:
+      - url: localhost:8000/clientes
+        name: Criar
+        meta:
+          id: req_b793ff5bf7c24e0aaf417935d9b4ffb2
+          created: 1775578143662
+          modified: 1776163707777
+          isPrivate: false
+          description: ""
+          sortKey: -1775580639700
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Jorgim",
+            	"cpf": "49216747870",
+            	"telefone": 1938289450,
+            	"cep": "13170023",
+            	"numero": 3965,
+            	"complemento": "Escola"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/clientes
+        name: Listar
+        meta:
+          id: req_2cb608d405044fa1baa1672a960e104d
+          created: 1775579633539
+          modified: 1775580687058
+          isPrivate: false
+          description: ""
+          sortKey: -1775580639450
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/clientes/58
+        name: Deletar
+        meta:
+          id: req_c5976aef996046989eef706760862d19
+          created: 1775589470813
+          modified: 1776169167884
+          isPrivate: false
+          description: ""
+          sortKey: -1775580639650
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8000/clientes/58
+        name: Atualizar
+        meta:
+          id: req_3a118d5c67f748c2b399aab2cc45f969
+          created: 1776163687484
+          modified: 1776169020948
+          isPrivate: false
+          description: ""
+          sortKey: -1775580639750
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Jorgim Bellini",
+            	"cpf": "49216747870",
+            	"telefone": 1938289450,
+            	"cep": "13170023",
+            	"numero": 3965,
+            	"complemento": "Escola"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Pedidos
+    meta:
+      id: fld_4ff956be89cf4076a6065108b1970a97
+      created: 1777392971377
+      modified: 1777392971377
+      sortKey: -1777392971377
+      description: ""
+    children:
+      - name: Itens Pedidos
+        meta:
+          id: fld_2bd16bcbd8054deaa63f3cb59d05ed68
+          created: 1777988324426
+          modified: 1777988327311
+          sortKey: -1777393000236
+          description: ""
+        children:
+          - url: localhost:8000/pedidos/item/5
+            name: Deletar Item
+            meta:
+              id: req_45bf411293e14b96b09408afe2071ce2
+              created: 1777984533505
+              modified: 1777988361231
+              isPrivate: false
+              description: ""
+              sortKey: -1777988353490
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:8000/pedidos/13/item
+            name: Adicionar Item
+            meta:
+              id: req_365669114167437284051e9ffe8ae588
+              created: 1777985545496
+              modified: 1777988355380
+              isPrivate: false
+              description: ""
+              sortKey: -1777988353690
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "produtoId": 13,
+                  "quantidade": 1,
+                  "valorItem": 10
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:8000/pedidos/item/5
+            name: Atualizar Item
+            meta:
+              id: req_df9b15d87e73428c881de33aa319ec13
+              created: 1777985745414
+              modified: 1777988989022
+              isPrivate: false
+              description: ""
+              sortKey: -1777988353540
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "quantidade": 5
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8000/pedidos/13/status
+            name: Alterar Status
+            meta:
+              id: req_0526923a17374d46885c91020eea6dd2
+              created: 1777987860563
+              modified: 1777988353647
+              isPrivate: false
+              description: ""
+              sortKey: -1777988353590
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "status": "Finalizado"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedidos
+        meta:
+          id: fld_65964b3ea87945288595cbecef95353c
+          created: 1777989023537
+          modified: 1777989028446
+          sortKey: -1777393000336
+          description: ""
+        children:
+          - url: localhost:8000/pedidos
+            name: Criar
+            meta:
+              id: req_0aa0b3c8886141bd99d4463794030f17
+              created: 1777392973949
+              modified: 1777989043343
+              isPrivate: false
+              description: ""
+              sortKey: -1777989043298
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"clienteId": 62,
+                	"itens":[
+                	{ "produtoId": 2, "quantidade": 1, "valorItem": 499.90 }
+                	]
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:8000/pedidos
+            name: Listar
+            meta:
+              id: req_edb20485f3494f35a6bd93f298f0f454
+              created: 1777980336168
+              modified: 1777989050180
+              isPrivate: false
+              description: ""
+              sortKey: -1777989043198
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:8000/pedidos/12
+            name: Deletar Pedido
+            meta:
+              id: req_ef4fae7be7bb43a39ec91781041b03b6
+              created: 1777987239363
+              modified: 1777989051716
+              isPrivate: false
+              description: ""
+              sortKey: -1777989043248
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_50c82fc7c249d1b01ad1a702de6e73785a4b0b45
+    created: 1774964088943
+    modified: 1774964088943
+environments:
+  name: Base Environment
+  meta:
+    id: env_50c82fc7c249d1b01ad1a702de6e73785a4b0b45
+    created: 1774964088926
+    modified: 1774964088926
+    isPrivate: false
